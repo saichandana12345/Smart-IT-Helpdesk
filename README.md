@@ -47,3 +47,7 @@ Python, SQL, and Excel results were compared. All 13 metrics matched successfull
 
 ## Project Status
 Completed as an integrated practical and capstone project.
+## Future Improvements
+- Add an interactive web-based helpdesk interface.
+- Integrate an AI-powered support assistant.
+- Generate automated ticket reports.
